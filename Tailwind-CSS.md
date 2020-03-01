@@ -1,9 +1,6 @@
-# Tailwind CSS
-
 - https://tailwindcss.com/docs/
 - https://www.npmjs.com/package/@curtisbelt/tailwindcss-extras
 - https://github.com/curtisbelt/tailwindcss-extras
-
 
 ## Configuration
 

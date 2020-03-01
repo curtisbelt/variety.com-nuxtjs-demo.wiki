@@ -1,0 +1,25 @@
+# Tailwind CSS
+
+- https://tailwindcss.com/docs/
+- https://www.npmjs.com/package/@curtisbelt/tailwindcss-extras
+- https://github.com/curtisbelt/tailwindcss-extras
+
+
+## Colors
+
+### Configuration
+
+These tools made it easy to setup a custom Tailwind CSS color palettes.
+
+- https://javisperez.github.io/tailwindcolorshades/
+- https://meyerweb.com/eric/tools/color-blend/#231F20:E1E5E6:9:hex
+
+### Naming Your Colors
+
+Tailwind uses literal color names (like red, green, etc.) and a numeric scale (where 100 is light and 900 is dark, with 500 being your base color) by default.
+
+**Variety Colors**: https://javisperez.github.io/tailwindcolorshades/#/?brand-yellow=ffec00&brand-teal=283841&teal=688B8F&blue=417ef4&brand-red=D71440&orange=F47E37&gray=828283&tv=1
+
+TODO: define color naming rules. stick to tailwind default color names and a 100-900 scale.
+
+TODO: expand on brand color naming, why it matters. "Colors just want to be themselves" For example, if a brand color is red. You might configure your `red-#00` to match and call it good. But think about if your brand color ever change to green. Sure, you can rename all `red-#00` to `green-#00` but what if you already had green set at a specific hue? And if you used red-500 on a warning dialog, now it's going to be a green warning dialog.

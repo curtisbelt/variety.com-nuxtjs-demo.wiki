@@ -5,16 +5,16 @@
 - https://github.com/curtisbelt/tailwindcss-extras
 
 
-## Colors
+## Configuration
 
-### Configuration
+### Colors
 
 These tools made it easy to setup a custom Tailwind CSS color palettes.
 
 - https://javisperez.github.io/tailwindcolorshades/
 - https://meyerweb.com/eric/tools/color-blend/#231F20:E1E5E6:9:hex
 
-### Naming Your Colors
+#### Naming Your Colors
 
 Tailwind uses literal color names (like red, green, etc.) and a numeric scale (where 100 is light and 900 is dark, with 500 being your base color) by default.
 

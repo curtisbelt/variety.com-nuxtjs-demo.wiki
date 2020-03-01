@@ -23,3 +23,12 @@ Tailwind uses literal color names (like red, green, etc.) and a numeric scale (w
 TODO: define color naming rules. stick to tailwind default color names and a 100-900 scale.
 
 TODO: expand on brand color naming, why it matters. "Colors just want to be themselves" For example, if a brand color is red. You might configure your `red-#00` to match and call it good. But think about if your brand color ever change to green. Sure, you can rename all `red-#00` to `green-#00` but what if you already had green set at a specific hue? And if you used red-500 on a warning dialog, now it's going to be a green warning dialog.
+
+## Future Improvements
+
+### Classes Sorter
+
+There is a prettier plugin recently created that claims to sort tailwind classes. If this can be part of linting as well to enforce its use, this could be valuable for making complex styles easier by any developer jumping in.
+
+- https://github.com/Acidic9/prettier-plugin-tailwind-classes-sorter
+

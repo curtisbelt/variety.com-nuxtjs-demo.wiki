@@ -6,4 +6,8 @@
 
 ## 2020-02-29
 
-- Tested out Storybook a bit
+- Tested out Storybook a bit. Apollo data doesn't come through, but that's OK because I think we need mock data here anyway. Tailwind CSS working fine.
+
+## 2020-03-01
+
+- Configuring TailwindCSS theme settings based on Variety-2020 mockups

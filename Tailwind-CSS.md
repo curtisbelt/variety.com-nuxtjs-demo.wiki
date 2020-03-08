@@ -25,11 +25,20 @@ https://javisperez.github.io/tailwindcolorshades/#/?brand-yellow=ffec00&brand-te
 
 
 
-## Future Improvements
+## Tooling
+
+### VSCode: Tailwind CSS Autocomplete
+
+- https://github.com/bradlc/vscode-tailwindcss
+
+The author is also planning to open source his `tailwindcss-language-server` soon, and is working on intelligent class sorting (https://discordapp.com/channels/486935104384532500/545695128640028684/648521903836889088).
+
 
 ### Classes Sorter
 
 There is a prettier plugin recently created that claims to sort tailwind classes. If this can be part of linting as well to enforce its use, this could be valuable for making complex styles easier by any developer jumping in.
+
+**The author of VSCode TailwindCSS is working on his own version of this (above), that will probably be more reliable as it will be aware of your tailwind.config.js.**
 
 - https://github.com/Acidic9/prettier-plugin-tailwind-classes-sorter
 

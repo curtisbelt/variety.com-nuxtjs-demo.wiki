@@ -4,9 +4,9 @@
 
 ## Configuration
 
-### Fonts
+### Custom Fonts & System Font Stacks
 
-If no fonts are configured, Tailwind provides generics: `font-sans`, `font-serif`, and `font-mono` - each configured with a priority list of common system fonts in the respective font class.
+If no fonts are configured, Tailwind provides generic classes: `font-sans`, `font-serif`, and `font-mono` - each configured with system font stacks.
 
 ```
 fontFamily: {
@@ -30,7 +30,7 @@ fontFamily: {
 }
 ```
 
-We want to setup our own webfonts though, of course. But let's not waste the utility of the defaults:
+We want to setup our own custom fonts though, of course. We can use the default system font stacks for our fall back fonts.
 
 ```
 fontFamily: {
@@ -42,7 +42,7 @@ fontFamily: {
 }
 ```
 
-This give us the following font utility classes, with backup system fonts of the same class just in case.
+This give us the following font utility classes:
 
 - `font-ibm-plex-sans`
 - `font-ibm-plex-serif`

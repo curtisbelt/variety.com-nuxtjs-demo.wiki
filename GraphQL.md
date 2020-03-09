@@ -4,3 +4,4 @@
 - https://docs.wpgraphql.com/guides/relay-spec/
 - https://apollo.vuejs.org/guide/apollo/#apollo-options
 - https://www.apollographql.com/docs/apollo-server/performance/apq/
+- https://github.com/nuxt-community/apollo-module/blob/master/test/fixture-multi-endpoints/nuxt.config.js

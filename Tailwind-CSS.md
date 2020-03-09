@@ -4,6 +4,53 @@
 
 ## Configuration
 
+### Fonts
+
+If no fonts are configured, Tailwind provides generics: `font-sans`, `font-serif`, and `font-mono` - each configured with a priority list of common system fonts in the respective font class.
+
+```
+fontFamily: {
+  sans: [
+    'system-ui',
+    '-apple-system',
+    'BlinkMacSystemFont',
+    '"Segoe UI"',
+    'Roboto',
+    '"Helvetica Neue"',
+    'Arial',
+    '"Noto Sans"',
+    'sans-serif',
+    '"Apple Color Emoji"',
+    '"Segoe UI Emoji"',
+    '"Segoe UI Symbol"',
+    '"Noto Color Emoji"',
+  ],
+  serif: ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif'],
+  mono: ['Menlo', 'Monaco', 'Consolas', '"Liberation Mono"', '"Courier New"', 'monospace'],
+}
+```
+
+We want to setup our own webfonts though, of course. But let's not waste the utility of the defaults:
+
+```
+fontFamily: {
+  'ibm-plex-sans': ['"IBM Plex Sans"', ...theme.fontFamily.sans],
+  'ibm-plex-serif': ['"IBM Plex Serif"', ...theme.fontFamily.serif],
+  'ibm-plex-mono': ['"IBM Plex Mono"', ...theme.fontFamily.mono],
+  'graphik-sans': ['"Graphik XX Cond"', ...theme.fontFamily.sans],
+  'para-supreme-serif': [ '"Para Supreme Regular"', ...theme.fontFamily.serif ]
+}
+```
+
+This give us the following font utility classes, with backup system fonts of the same class just in case.
+
+- `font-ibm-plex-sans`
+- `font-ibm-plex-serif`
+- `font-ibm-plex-mono`
+- `font-graphik-sans`
+- `font-para-supreme-serif`
+
+
 ### Colors
 
 - TODO: define color naming rules. stick to tailwind default color names and a 100-900 scale.
@@ -36,9 +83,7 @@ The author is also planning to open source his `tailwindcss-language-server` soo
 
 ### Classes Sorter
 
-There is a prettier plugin recently created that claims to sort tailwind classes. If this can be part of linting as well to enforce its use, this could be valuable for making complex styles easier by any developer jumping in.
-
-**The author of VSCode TailwindCSS is working on his own version of this (above), that will probably be more reliable as it will be aware of your tailwind.config.js.**
+There is a prettier plugin created to sort tailwind classes. **It does not yet support Vue** but it's listed as a planned feature. If this can be part of linting as well to enforce its use, this could be valuable for improving readability by enforcing consistency, which will form muscle memory transferable to any component regardless of who has worked on it.
 
 - https://github.com/Acidic9/prettier-plugin-tailwind-classes-sorter
 

@@ -1,13 +1,16 @@
-## 2020-02-27
+Why
 
-- Started project
-- Installed and activated WordPress plugin wp-graphql, it required no configuration
-- Setup Apollo for Nuxt.js, was pretty easy - made first working component w/ graphql that displays wordpress menu items
+**What challenges do we face in our current stack, that would be solved with the new stack?**
 
-## 2020-02-29
+Larva - many of the problems Larva seeks to solve are solved in the modern JS ecosystem.
 
-- Tested out Storybook a bit. Apollo data doesn't come through, but that's OK because I think we need mock data here anyway. Tailwind CSS working fine.
+Unified dependency management - we do not have any form of this currently. Assets are handled by each individual theme and plugin resulting in large amount of duplication. If each plugin starts to use enhanced features using React, those files are redundantly added which is adding tremendous bloat.
 
-## 2020-03-01
 
-- Configuring TailwindCSS theme settings based on Variety-2020 mockups
+**Why Vue.js/Nuxt.js vs React.js/Next.js?**
+
+The honest truth is because I have prior experience with Vue.js/Nuxt.js.
+
+I have other hypothetical reasons such as ease of use/lower learning curve - but this is only from what I read online, and should be looked into independently.
+
+WordPress' uses React for Gutenberg and that's brings an argument of consistency for using it on the frontend. However, other than "also being React", there's no React-specific advantage on the frontend, as everything goes through graphql queries, creating an air-gap between front-end back-end tech stacks.

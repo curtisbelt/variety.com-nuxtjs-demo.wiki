@@ -1,0 +1,1 @@
+Editor-agnostic auto-formatting can be achieved with ESLint/Prettier configuration.

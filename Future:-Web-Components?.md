@@ -1,0 +1,4 @@
+- https://blog.heroku.com/building-with-web-components
+- https://www.heroku.com/podcasts/codeish/38-building-with-web-components
+- https://www.manning.com/books/web-components-in-action
+- https://vuejsdevelopers.com/2018/05/21/vue-js-web-component/

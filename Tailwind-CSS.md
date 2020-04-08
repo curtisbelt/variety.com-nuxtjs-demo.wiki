@@ -2,6 +2,12 @@
 - https://www.npmjs.com/package/@curtisbelt/tailwindcss-extras
 - https://github.com/curtisbelt/tailwindcss-extras
 
+## Used By:
+
+- https://builtwithtailwind.com/
+- https://www.spiegel.de/
+- https://laracasts.com/
+
 ## Configuration
 
 ### Custom Fonts & System Font Stacks

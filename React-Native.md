@@ -1,0 +1,1 @@
+For tailwind can we use https://github.com/kristerkari/react-native-postcss-transformer

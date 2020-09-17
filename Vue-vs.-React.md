@@ -1,3 +1,19 @@
+Update: This may swing wildly in React's favor depending on:
+
+1) If interoperability between the React frontend and Gutenberg components in the backend is practical to achieve. Currently this doesn't seem to be the case (needs further look).
+2) If many problems facing Gutenberg + GraphQL are fixed
+
+See:
+
+- https://pantheon.io/blog/what-gutenberg-means-headlessdecoupled-cms
+- https://medium.com/trbl/why-were-not-using-wordpress-gutenberg-yet-48824c5ad714
+- https://arcctrl.com/2018/04/24/how-to-gutenberg-headless/
+- https://github.com/royboy789/gutenberg-object-plugin
+- https://github.com/WordPress/gutenberg/issues/8352
+
+***
+
+
 - Mildly related https://en.wikipedia.org/wiki/Not_invented_here
 
 - Good side-by-sides of basic React/Vue code https://medium.com/javascript-in-plain-english/i-created-the-exact-same-app-in-react-and-vue-here-are-the-differences-2019-edition-42ba2cab9e56

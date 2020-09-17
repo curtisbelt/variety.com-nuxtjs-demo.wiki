@@ -1,4 +1,0 @@
-- Host on AWS
-- New Relic (ask if can use PMC account)
-- Looker (ask if can use pmc.looker.com)
-- Load testing https://www.blazemeter.com/ - free up to 50 concurrent. Will need to work with PMC devops for real-world load testing if this project gets that far along!
